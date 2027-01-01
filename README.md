@@ -1,27 +1,22 @@
-# QA with Aniket
+# AniketQA — Freelance QA & Test Automation
 
-A responsive, single-page website for sharing practical software testing lessons, automation examples, and QA interview preparation.
+A responsive portfolio for Aniket Supe, focused on freelance quality assurance support for web applications.
 
-## Focus areas
-- Manual software testing
-- Selenium with Java
-- Playwright with JavaScript
-- API testing with Postman
-- SQL and interview practice
+## Services
+- Manual website testing: functional flows, forms, validations, regression checks, reproducible bug reports
+- Browser test automation: Playwright with JavaScript and Selenium with Java
+- API and data validation: Postman REST API checks, status-code and response validation, SQL checks
 
-## Website
-The site is a static HTML/CSS page in `index.html`.
+## Portfolio
+- Website: https://asupe93.github.io/my-portfolio/
+- Playwright JavaScript e-commerce automation: https://github.com/asupe93/playwright-js-ecommerce-automation
+- LinkedIn: https://www.linkedin.com/in/aniket-supe-8a1303252/
+- Resume: https://asupe93.github.io/my-portfolio/resume.html
+
+## Contact
+For project enquiries: aniketsupe2@gmail.com
+
+When contacting, please share the application type, target workflows, test environment, expected deliverables, and timeline. Scope and pricing should be agreed before work starts.
 
 ## Deployment
-The `.github/workflows/deploy.yml` workflow deploys the site to GitHub Pages whenever changes are pushed to the `main` branch.
-
-To finish enabling the first deployment:
-1. Open this repository on GitHub.
-2. Select **Settings → Pages**.
-3. Under **Build and deployment → Source**, select **GitHub Actions**.
-4. Open **Actions** and check the workflow named **Deploy QA with Aniket to GitHub Pages**.
-
-Once deployed, the project URL should be `https://asupe93.github.io/my-portfolio/`.
-
-## Project link
-https://github.com/asupe93/playwright-js-ecommerce-automation
+The `.github/workflows/deploy.yml` workflow deploys the static site to GitHub Pages when changes are pushed to `main`. Check the Actions tab for the latest deployment status.
